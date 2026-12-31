@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Missing Buff Tracker
+## Notes: Alerts you out of combat when a whitelisted buff is missing.
+## Author: Hynch
+## Version: 1.0.0
+## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
+## AddonCompartmentFunc: MissingBuffTracker_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: MissingBuffTracker_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: MissingBuffTracker_OnAddonCompartmentLeave
+## SavedVariablesPerCharacter: MissingBuffTrackerDB
+
+MissingBuffTracker.lua
+Options.lua
